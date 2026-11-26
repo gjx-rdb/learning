@@ -1,0 +1,17 @@
+# Visual Studio 缓存目录
+.vs/
+
+# 编译产物
+*.exe
+*.obj
+*.o
+*.out
+build/
+Debug/
+Release/
+x64/
+x86/
+
+# 系统文件
+Thumbs.db
+desktop.ini
